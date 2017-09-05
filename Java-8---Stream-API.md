@@ -14,3 +14,9 @@ Create a stream without a collection with [Stream.of()](http://docs.oracle.com/j
 `
 Stream.of("x1", "x2", "x3").findFirst().ifPresent(System.out::println);  // x1
 `
+
+### Different types of streams
+* Object streams
+* IntStreams
+* LongStreams
+* DoubleStreams
