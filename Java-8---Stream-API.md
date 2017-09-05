@@ -16,7 +16,15 @@ Stream.of("x1", "x2", "x3").findFirst().ifPresent(System.out::println);  // x1
 `
 
 ### Different types of streams
-* Object streams
-* IntStreams
-* LongStreams
-* DoubleStreams
+* Object streams  
+* Primitive streams  
+    * IntStream  
+    * LongStream  
+    * DoubleStream  
+ 
+Primitive streams support aggregate operations [sum()](http://docs.oracle.com/javase/8/docs/api/java/util/stream/IntStream.html#sum--) and [average()](http://docs.oracle.com/javase/8/docs/api/java/util/stream/IntStream.html#average--).
+
+IntStream example (replace for-loop)  
+`
+IntStream.range(1, 4).forEach(System.out::println);
+`
